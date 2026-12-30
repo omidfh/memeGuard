@@ -5,8 +5,6 @@ A mobile-first web app, built to run as a **Telegram Mini App**, that helps peop
 **2nd place in the TON API track of the [TON Society Hackers League hackathon](https://eco.ton.org/en/opportunities/hackers-league-winter-2024) (Winter 2024), which received 1,200+ projects.** ([Winners announcement video, TON API track at 13:59](https://www.youtube.com/live/R2Cj_rhR3DA?t=839))
 
 - **Live demo:** https://memegg.netlify.app/
-- **Telegram bot:** https://t.me/Meme_guard_bot/MemeGuard
-- **Community channel:** https://t.me/memeguardton
 
 > MemeGuard was designed mainly for phones and for use inside Telegram, because that is where TON users are. It also works in a desktop browser, but the mobile layout is the primary one.
 
